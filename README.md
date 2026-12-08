@@ -1,5 +1,7 @@
 # SMS Spam Classifier
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/temurxon-abulqosimov/ai-ml/blob/main/notebooks/spam_classifier.ipynb)
+
 Classifies SMS messages as **spam** or **ham** using TF-IDF features and three
 linear models: Multinomial Naive Bayes, Logistic Regression and a linear SVM.
 
@@ -69,7 +71,16 @@ Confusion matrix: 963 true ham, 3 ham flagged as spam, 10 spam missed,
 
 Full numbers are written to `models/results.json`.
 
-## Usage
+## Run in Google Colab
+
+Open `notebooks/spam_classifier.ipynb` in Colab and choose **Runtime → Run all**. The notebook is
+self-contained: it downloads the dataset, runs the whole workflow, plots the confusion matrix and
+downloads `spam_classifier.joblib` and `results.json` to your computer. No GPU is needed.
+
+The repository is private, so Colab asks you to authorize GitHub the first time
+(tick **Include private repos**). Alternatively use **File → Upload notebook** in Colab.
+
+## Run locally
 
 ```bash
 pip install -r requirements.txt
